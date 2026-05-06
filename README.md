@@ -60,7 +60,7 @@ I build intelligent systems that solve real-world problems using deep learning a
 
 | 🔗 Project | 📝 Description | 🛠️ Tech |
 |-----------|---------------|---------|
-| | 🚗 [Automated Road Damage Detection using UAV Images](https://github.com/sujitha1706/road-damage-detection-yolo) | Deep learning-based road damage detection from UAV/drone images using YOLOv8 | Python, YOLOv8, TensorFlow, OpenCV | |
+| 🚗 [Automated Road Damage Detection using UAV Images](https://github.com/sujitha1706/road-damage-detection-yolo) | Deep learning-based road damage detection from UAV/drone images using YOLOv8 | Python, YOLOv8, TensorFlow, OpenCV |
 | 🏦 [Bank Management System](https://github.com/sujitha1706/Bank-Management-System) | Full-featured banking app with account management, transactions & admin panel | Java, JDBC, MySQL |
 | 📱 [Social Media Blog API](https://github.com/sujitha1706/sujitha1706-PEP-SpringSocialMediaBlogAPI-Project) | RESTful social media backend with user auth and post management | Spring Boot, Java, H2 |
 | 🛒 [E-Commerce Platform](https://github.com/sujitha1706/E-commerce) | Frontend e-commerce site with product listings and cart functionality | HTML, CSS, JavaScript |
